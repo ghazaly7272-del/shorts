@@ -1,0 +1,22 @@
+{
+  "name": "zoz-shorts-backend",
+  "version": "1.0.0",
+  "description": "Backend مشترك لتحويل الفيديوهات الطويلة لـ Shorts بالذكاء الاصطناعي",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "dotenv": "^16.4.5",
+    "uuid": "^9.0.1",
+    "@anthropic-ai/sdk": "^0.27.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
